@@ -1,0 +1,11 @@
+# Veri seti ve büyük dosyalar repoya girmez
+data/
+*.zip
+*.npy
+*.pt
+*.pth
+
+# Sistem ve Jupyter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
