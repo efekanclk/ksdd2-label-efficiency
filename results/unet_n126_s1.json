@@ -1,0 +1,1 @@
+{"img_ap":0.9018910688,"pix_ap":0.8033946781,"img_auroc":0.9455053895,"pix_auroc":0.9778845795,"dice":0.6593803824,"thr":0.42,"method":"unet","n":126,"seed":1,"gpu":"Tesla T4","epochs":30,"best_epoch":17,"val_pix_ap":0.8139653729,"time_s":423.3884768486}
