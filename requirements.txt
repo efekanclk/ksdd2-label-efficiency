@@ -1,0 +1,14 @@
+# Versions from the Google Colab runtime used for the experiments.
+# On Colab, torch and torchvision come preinstalled with CUDA support.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.16.3
+pillow==13.0.0
+matplotlib==3.10.0
+
+# Installed with pip inside 01_data.ipynb and 04_unet.ipynb
+imagehash
+segmentation-models-pytorch
